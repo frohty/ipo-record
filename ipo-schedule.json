@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T19:57:17+09:00",
+  "generatedAt": "2026-12-03T02:29:57+09:00",
   "source": "OpenDART + KIND",
   "notice": "청약정보는 OpenDART, 상장예정일은 한국거래소 KIND에서 종목명과 청약기간이 일치할 때만 반영합니다. 미확인 종목은 상장대기로 유지됩니다.",
   "items": [
@@ -129,7 +129,7 @@
       "kindUrl": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain"
     },
     {
-      "id": "dart-20261125000378",
+      "id": "dart-20261202000008",
       "name": "마더스제약",
       "date": "2026-12-08",
       "endDate": "2026-12-09",
@@ -140,8 +140,8 @@
       "industry": null,
       "description": "OpenDART 증권신고서에서 확인된 신규상장 일정",
       "source": "OpenDART",
-      "sourceUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000378",
-      "receiptNo": "20261125000378"
+      "sourceUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000008",
+      "receiptNo": "20261202000008"
     },
     {
       "id": "dart-20261125000586",
@@ -181,12 +181,14 @@
       "broker": "한국투자증권",
       "price": null,
       "priceBand": "8,000원 (공시 표시값)",
-      "listing": null,
+      "listing": "2026-12-22",
       "industry": null,
       "description": "OpenDART 증권신고서에서 확인된 신규상장 일정",
       "source": "OpenDART",
       "sourceUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000242",
-      "receiptNo": "20261201000242"
+      "receiptNo": "20261201000242",
+      "listingSource": "KIND",
+      "kindUrl": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain"
     },
     {
       "id": "dart-20261112000690",
@@ -204,7 +206,7 @@
       "receiptNo": "20261112000690"
     },
     {
-      "id": "dart-20261117000221",
+      "id": "dart-20261202000342",
       "name": "엠디에스코리아",
       "date": "2026-12-14",
       "endDate": "2026-12-15",
@@ -215,8 +217,8 @@
       "industry": null,
       "description": "OpenDART 증권신고서에서 확인된 신규상장 일정",
       "source": "OpenDART",
-      "sourceUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261117000221",
-      "receiptNo": "20261117000221"
+      "sourceUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000342",
+      "receiptNo": "20261202000342"
     },
     {
       "id": "dart-20261113001531",
@@ -232,21 +234,6 @@
       "source": "OpenDART",
       "sourceUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001531",
       "receiptNo": "20261113001531"
-    },
-    {
-      "id": "dart-20261112000748",
-      "name": "태석광학",
-      "date": "2026-12-14",
-      "endDate": "2026-12-15",
-      "broker": "신한투자증권, 대신증권",
-      "price": null,
-      "priceBand": "17,500원 (공시 표시값)",
-      "listing": null,
-      "industry": null,
-      "description": "OpenDART 증권신고서에서 확인된 신규상장 일정",
-      "source": "OpenDART",
-      "sourceUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000748",
-      "receiptNo": "20261112000748"
     },
     {
       "id": "dart-20261117000140",
@@ -292,6 +279,36 @@
       "source": "OpenDART",
       "sourceUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261120000538",
       "receiptNo": "20261120000538"
+    },
+    {
+      "id": "dart-20261202000422",
+      "name": "비엔케이제4호기업인수목적",
+      "date": "2027-01-11",
+      "endDate": "2027-01-12",
+      "broker": "BNK투자증권",
+      "price": null,
+      "priceBand": "2,000원 (공시 표시값)",
+      "listing": null,
+      "industry": null,
+      "description": "OpenDART 증권신고서에서 확인된 신규상장 일정",
+      "source": "OpenDART",
+      "sourceUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000422",
+      "receiptNo": "20261202000422"
+    },
+    {
+      "id": "dart-20261202000378",
+      "name": "태석광학",
+      "date": "2027-01-18",
+      "endDate": "2027-01-19",
+      "broker": "신한투자증권, 대신증권",
+      "price": null,
+      "priceBand": "17,500원 (공시 표시값)",
+      "listing": null,
+      "industry": null,
+      "description": "OpenDART 증권신고서에서 확인된 신규상장 일정",
+      "source": "OpenDART",
+      "sourceUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000378",
+      "receiptNo": "20261202000378"
     },
     {
       "id": "dart-20261127001324",
