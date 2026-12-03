@@ -1,24 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T02:29:57+09:00",
+  "generatedAt": "2026-12-04T06:35:02+09:00",
   "source": "OpenDART + KIND",
   "notice": "청약정보는 OpenDART, 상장예정일은 한국거래소 KIND에서 종목명과 청약기간이 일치할 때만 반영합니다. 미확인 종목은 상장대기로 유지됩니다.",
   "items": [
-    {
-      "id": "dart-20261117000119",
-      "name": "에스에프씨",
-      "date": "2026-11-18",
-      "endDate": "2026-11-19",
-      "broker": "미래에셋증권, 한국투자증권, 삼성증권",
-      "price": null,
-      "priceBand": "31,600원 (공시 표시값)",
-      "listing": null,
-      "industry": null,
-      "description": "OpenDART 증권신고서에서 확인된 신규상장 일정",
-      "source": "OpenDART",
-      "sourceUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261117000119",
-      "receiptNo": "20261117000119"
-    },
     {
       "id": "dart-20261120000119",
       "name": "아델",
@@ -33,21 +18,6 @@
       "source": "OpenDART",
       "sourceUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261120000119",
       "receiptNo": "20261120000119"
-    },
-    {
-      "id": "dart-20261127001899",
-      "name": "신영해피투모로우제12호기업인수목적",
-      "date": "2026-11-24",
-      "endDate": "2026-11-25",
-      "broker": "신영증권",
-      "price": null,
-      "priceBand": "2,000원 (공시 표시값)",
-      "listing": null,
-      "industry": null,
-      "description": "OpenDART 증권신고서에서 확인된 신규상장 일정",
-      "source": "OpenDART",
-      "sourceUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001899",
-      "receiptNo": "20261127001899"
     },
     {
       "id": "dart-20261123000066",
@@ -102,14 +72,12 @@
       "broker": "우리투자증권",
       "price": null,
       "priceBand": "2,000원 (공시 표시값)",
-      "listing": "2026-12-14",
+      "listing": null,
       "industry": null,
       "description": "OpenDART 증권신고서에서 확인된 신규상장 일정",
       "source": "OpenDART",
       "sourceUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001304",
-      "receiptNo": "20261130001304",
-      "listingSource": "KIND",
-      "kindUrl": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain"
+      "receiptNo": "20261130001304"
     },
     {
       "id": "dart-20261201000052",
@@ -119,14 +87,12 @@
       "broker": "한국투자증권",
       "price": null,
       "priceBand": "20,000원 (공시 표시값)",
-      "listing": "2026-12-16",
+      "listing": null,
       "industry": null,
       "description": "OpenDART 증권신고서에서 확인된 신규상장 일정",
       "source": "OpenDART",
       "sourceUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000052",
-      "receiptNo": "20261201000052",
-      "listingSource": "KIND",
-      "kindUrl": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain"
+      "receiptNo": "20261201000052"
     },
     {
       "id": "dart-20261202000008",
@@ -144,7 +110,7 @@
       "receiptNo": "20261202000008"
     },
     {
-      "id": "dart-20261125000586",
+      "id": "dart-20261203000007",
       "name": "다비오",
       "date": "2026-12-09",
       "endDate": "2026-12-10",
@@ -155,11 +121,11 @@
       "industry": null,
       "description": "OpenDART 증권신고서에서 확인된 신규상장 일정",
       "source": "OpenDART",
-      "sourceUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000586",
-      "receiptNo": "20261125000586"
+      "sourceUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000007",
+      "receiptNo": "20261203000007"
     },
     {
-      "id": "dart-20261118000136",
+      "id": "dart-20261203000015",
       "name": "인터엑스",
       "date": "2026-12-09",
       "endDate": "2026-12-10",
@@ -170,8 +136,8 @@
       "industry": null,
       "description": "OpenDART 증권신고서에서 확인된 신규상장 일정",
       "source": "OpenDART",
-      "sourceUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261118000136",
-      "receiptNo": "20261118000136"
+      "sourceUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000015",
+      "receiptNo": "20261203000015"
     },
     {
       "id": "dart-20261201000242",
@@ -181,14 +147,12 @@
       "broker": "한국투자증권",
       "price": null,
       "priceBand": "8,000원 (공시 표시값)",
-      "listing": "2026-12-22",
+      "listing": null,
       "industry": null,
       "description": "OpenDART 증권신고서에서 확인된 신규상장 일정",
       "source": "OpenDART",
       "sourceUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000242",
-      "receiptNo": "20261201000242",
-      "listingSource": "KIND",
-      "kindUrl": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain"
+      "receiptNo": "20261201000242"
     },
     {
       "id": "dart-20261112000690",
@@ -206,7 +170,7 @@
       "receiptNo": "20261112000690"
     },
     {
-      "id": "dart-20261202000342",
+      "id": "dart-20261203000078",
       "name": "엠디에스코리아",
       "date": "2026-12-14",
       "endDate": "2026-12-15",
@@ -217,8 +181,8 @@
       "industry": null,
       "description": "OpenDART 증권신고서에서 확인된 신규상장 일정",
       "source": "OpenDART",
-      "sourceUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000342",
-      "receiptNo": "20261202000342"
+      "sourceUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000078",
+      "receiptNo": "20261203000078"
     },
     {
       "id": "dart-20261113001531",
@@ -318,14 +282,12 @@
       "broker": "KB증권",
       "price": null,
       "priceBand": "5,000원 (공시 표시값)",
-      "listing": "2027-02-03",
+      "listing": null,
       "industry": null,
       "description": "OpenDART 증권신고서에서 확인된 신규상장 일정",
       "source": "OpenDART",
       "sourceUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001324",
-      "receiptNo": "20261127001324",
-      "listingSource": "KIND",
-      "kindUrl": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain"
+      "receiptNo": "20261127001324"
     }
   ]
 }
