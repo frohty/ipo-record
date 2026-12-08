@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T12:32:40+09:00",
+  "generatedAt": "2026-12-08T16:46:42+09:00",
   "source": "OpenDART + KIND",
   "notice": "청약정보는 OpenDART, 상장예정일은 한국거래소 KIND에서 종목명과 청약기간이 일치할 때만 반영합니다. 미확인 종목은 상장대기로 유지됩니다.",
   "items": [
@@ -67,7 +67,7 @@
       "kindUrl": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain"
     },
     {
-      "id": "dart-20261130001304",
+      "id": "dart-20261207000343",
       "name": "우리투자제1호기업인수목적",
       "date": "2026-12-02",
       "endDate": "2026-12-03",
@@ -78,8 +78,8 @@
       "industry": null,
       "description": "OpenDART 증권신고서에서 확인된 신규상장 일정",
       "source": "OpenDART",
-      "sourceUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001304",
-      "receiptNo": "20261130001304",
+      "sourceUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000343",
+      "receiptNo": "20261207000343",
       "listingSource": "KIND",
       "kindUrl": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain"
     },
@@ -116,7 +116,7 @@
       "receiptNo": "20261207000029"
     },
     {
-      "id": "dart-20261203000007",
+      "id": "dart-20261208000293",
       "name": "다비오",
       "date": "2026-12-09",
       "endDate": "2026-12-10",
@@ -127,11 +127,11 @@
       "industry": null,
       "description": "OpenDART 증권신고서에서 확인된 신규상장 일정",
       "source": "OpenDART",
-      "sourceUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000007",
-      "receiptNo": "20261203000007"
+      "sourceUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000293",
+      "receiptNo": "20261208000293"
     },
     {
-      "id": "dart-20261203000015",
+      "id": "dart-20261208000139",
       "name": "인터엑스",
       "date": "2026-12-09",
       "endDate": "2026-12-10",
@@ -142,13 +142,13 @@
       "industry": null,
       "description": "OpenDART 증권신고서에서 확인된 신규상장 일정",
       "source": "OpenDART",
-      "sourceUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000015",
-      "receiptNo": "20261203000015",
+      "sourceUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000139",
+      "receiptNo": "20261208000139",
       "listingSource": "KIND",
       "kindUrl": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain"
     },
     {
-      "id": "dart-20261201000242",
+      "id": "dart-20261208000190",
       "name": "데스틴파워",
       "date": "2026-12-11",
       "endDate": "2026-12-14",
@@ -159,8 +159,8 @@
       "industry": null,
       "description": "OpenDART 증권신고서에서 확인된 신규상장 일정",
       "source": "OpenDART",
-      "sourceUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000242",
-      "receiptNo": "20261201000242",
+      "sourceUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000190",
+      "receiptNo": "20261208000190",
       "listingSource": "KIND",
       "kindUrl": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain"
     },
@@ -210,37 +210,7 @@
       "receiptNo": "20261207000033"
     },
     {
-      "id": "dart-20261117000140",
-      "name": "이나인페이",
-      "date": "2026-12-16",
-      "endDate": "2026-12-17",
-      "broker": "한국투자증권",
-      "price": null,
-      "priceBand": "7,500원 (공시 표시값)",
-      "listing": null,
-      "industry": null,
-      "description": "OpenDART 증권신고서에서 확인된 신규상장 일정",
-      "source": "OpenDART",
-      "sourceUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261117000140",
-      "receiptNo": "20261117000140"
-    },
-    {
-      "id": "dart-20261124000540",
-      "name": "범한메카텍",
-      "date": "2026-12-17",
-      "endDate": "2026-12-18",
-      "broker": "NH투자증권, 유진투자증권, BNK투자증권",
-      "price": null,
-      "priceBand": "22,800원 (공시 표시값)",
-      "listing": null,
-      "industry": null,
-      "description": "OpenDART 증권신고서에서 확인된 신규상장 일정",
-      "source": "OpenDART",
-      "sourceUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000540",
-      "receiptNo": "20261124000540"
-    },
-    {
-      "id": "dart-20261120000538",
+      "id": "dart-20261207000174",
       "name": "피지티",
       "date": "2026-12-17",
       "endDate": "2026-12-18",
@@ -251,8 +221,8 @@
       "industry": null,
       "description": "OpenDART 증권신고서에서 확인된 신규상장 일정",
       "source": "OpenDART",
-      "sourceUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261120000538",
-      "receiptNo": "20261120000538",
+      "sourceUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000174",
+      "receiptNo": "20261207000174",
       "listingSource": "KIND",
       "kindUrl": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain"
     },
@@ -287,6 +257,21 @@
       "receiptNo": "20261202000378"
     },
     {
+      "id": "dart-20261208000242",
+      "name": "이나인페이",
+      "date": "2027-01-19",
+      "endDate": "2027-01-20",
+      "broker": "한국투자증권",
+      "price": null,
+      "priceBand": "7,500원 (공시 표시값)",
+      "listing": null,
+      "industry": null,
+      "description": "OpenDART 증권신고서에서 확인된 신규상장 일정",
+      "source": "OpenDART",
+      "sourceUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000242",
+      "receiptNo": "20261208000242"
+    },
+    {
       "id": "dart-20261127001324",
       "name": "씨아이에스케미칼",
       "date": "2027-01-21",
@@ -302,6 +287,21 @@
       "receiptNo": "20261127001324",
       "listingSource": "KIND",
       "kindUrl": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain"
+    },
+    {
+      "id": "dart-20261207000209",
+      "name": "범한메카텍",
+      "date": "2027-01-25",
+      "endDate": "2027-01-26",
+      "broker": "NH투자증권, 유진투자증권, BNK투자증권",
+      "price": null,
+      "priceBand": "22,800원 (공시 표시값)",
+      "listing": null,
+      "industry": null,
+      "description": "OpenDART 증권신고서에서 확인된 신규상장 일정",
+      "source": "OpenDART",
+      "sourceUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000209",
+      "receiptNo": "20261207000209"
     }
   ]
 }
