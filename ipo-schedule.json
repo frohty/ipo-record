@@ -1,24 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T15:48:56+09:00",
+  "generatedAt": "2026-12-10T19:28:50+09:00",
   "source": "OpenDART + KIND",
   "notice": "청약정보는 OpenDART, 상장예정일은 한국거래소 KIND에서 종목명과 청약기간이 일치할 때만 반영합니다. 미확인 종목은 상장대기로 유지됩니다.",
   "items": [
-    {
-      "id": "dart-20261123000066",
-      "name": "케이엠에프",
-      "date": "2026-11-24",
-      "endDate": "2026-11-25",
-      "broker": "IBK투자증권",
-      "price": null,
-      "priceBand": "15,000원 (공시 표시값)",
-      "listing": null,
-      "industry": null,
-      "description": "OpenDART 증권신고서에서 확인된 신규상장 일정",
-      "source": "OpenDART",
-      "sourceUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000066",
-      "receiptNo": "20261123000066"
-    },
     {
       "id": "dart-20261126000470",
       "name": "에이엔에이치스트럭쳐",
@@ -135,7 +120,7 @@
       "kindUrl": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain"
     },
     {
-      "id": "dart-20261208000190",
+      "id": "dart-20261210000526",
       "name": "데스틴파워",
       "date": "2026-12-11",
       "endDate": "2026-12-14",
@@ -146,13 +131,13 @@
       "industry": null,
       "description": "OpenDART 증권신고서에서 확인된 신규상장 일정",
       "source": "OpenDART",
-      "sourceUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000190",
-      "receiptNo": "20261208000190",
+      "sourceUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000526",
+      "receiptNo": "20261210000526",
       "listingSource": "KIND",
       "kindUrl": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain"
     },
     {
-      "id": "dart-20261204000309",
+      "id": "dart-20261210000199",
       "name": "KTE",
       "date": "2026-12-14",
       "endDate": "2026-12-15",
@@ -163,8 +148,8 @@
       "industry": null,
       "description": "OpenDART 증권신고서에서 확인된 신규상장 일정",
       "source": "OpenDART",
-      "sourceUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000309",
-      "receiptNo": "20261204000309"
+      "sourceUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000199",
+      "receiptNo": "20261210000199"
     },
     {
       "id": "dart-20261209000008",
@@ -174,12 +159,14 @@
       "broker": "미래에셋증권",
       "price": null,
       "priceBand": "9,500원 (공시 표시값)",
-      "listing": null,
+      "listing": "2026-12-23",
       "industry": null,
       "description": "OpenDART 증권신고서에서 확인된 신규상장 일정",
       "source": "OpenDART",
       "sourceUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000008",
-      "receiptNo": "20261209000008"
+      "receiptNo": "20261209000008",
+      "listingSource": "KIND",
+      "kindUrl": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain"
     },
     {
       "id": "dart-20261207000033",
