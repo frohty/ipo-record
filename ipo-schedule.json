@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T11:30:30+09:00",
+  "generatedAt": "2026-12-18T10:31:39+09:00",
   "source": "OpenDART + KIND",
   "notice": "청약정보는 OpenDART, 상장예정일은 한국거래소 KIND에서 종목명과 청약기간이 일치할 때만 반영합니다. 미확인 종목은 상장대기로 유지됩니다.",
   "items": [
@@ -35,23 +35,6 @@
       "source": "OpenDART",
       "sourceUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000029",
       "receiptNo": "20261207000029"
-    },
-    {
-      "id": "dart-20261214000447",
-      "name": "다비오",
-      "date": "2026-12-09",
-      "endDate": "2026-12-10",
-      "broker": "대신증권",
-      "price": null,
-      "priceBand": "12,300원 (공시 표시값)",
-      "listing": "2026-12-18",
-      "industry": null,
-      "description": "OpenDART 증권신고서에서 확인된 신규상장 일정",
-      "source": "OpenDART",
-      "sourceUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214000447",
-      "receiptNo": "20261214000447",
-      "listingSource": "KIND",
-      "kindUrl": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain"
     },
     {
       "id": "dart-20261214000462",
@@ -120,19 +103,21 @@
       "kindUrl": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain"
     },
     {
-      "id": "dart-20261211000406",
+      "id": "dart-20261217000319",
       "name": "제논",
       "date": "2026-12-14",
       "endDate": "2026-12-15",
       "broker": "삼성증권",
       "price": null,
       "priceBand": "9,700원 (공시 표시값)",
-      "listing": null,
+      "listing": "2026-12-24",
       "industry": null,
       "description": "OpenDART 증권신고서에서 확인된 신규상장 일정",
       "source": "OpenDART",
-      "sourceUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000406",
-      "receiptNo": "20261211000406"
+      "sourceUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000319",
+      "receiptNo": "20261217000319",
+      "listingSource": "KIND",
+      "kindUrl": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain"
     },
     {
       "id": "dart-20261202000422",
