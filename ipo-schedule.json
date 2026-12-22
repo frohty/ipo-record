@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T10:20:03+09:00",
+  "generatedAt": "2026-12-22T12:22:48+09:00",
   "source": "OpenDART + KIND",
   "notice": "청약정보는 OpenDART, 상장예정일은 한국거래소 KIND에서 종목명과 청약기간이 일치할 때만 반영합니다. 미확인 종목은 상장대기로 유지됩니다.",
   "items": [
@@ -35,23 +35,6 @@
       "source": "OpenDART",
       "sourceUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000029",
       "receiptNo": "20261207000029"
-    },
-    {
-      "id": "dart-20261216000247",
-      "name": "데스틴파워",
-      "date": "2026-12-11",
-      "endDate": "2026-12-14",
-      "broker": "한국투자증권",
-      "price": null,
-      "priceBand": "8,000원 (공시 표시값)",
-      "listing": "2026-12-22",
-      "industry": null,
-      "description": "OpenDART 증권신고서에서 확인된 신규상장 일정",
-      "source": "OpenDART",
-      "sourceUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000247",
-      "receiptNo": "20261216000247",
-      "listingSource": "KIND",
-      "kindUrl": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain"
     },
     {
       "id": "dart-20261210000199",
@@ -148,7 +131,7 @@
       "receiptNo": "20261215000440"
     },
     {
-      "id": "dart-20261208000242",
+      "id": "dart-20261221000229",
       "name": "이나인페이",
       "date": "2027-01-19",
       "endDate": "2027-01-20",
@@ -159,8 +142,8 @@
       "industry": null,
       "description": "OpenDART 증권신고서에서 확인된 신규상장 일정",
       "source": "OpenDART",
-      "sourceUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000242",
-      "receiptNo": "20261208000242"
+      "sourceUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000229",
+      "receiptNo": "20261221000229"
     },
     {
       "id": "dart-20261221000016",
@@ -208,6 +191,21 @@
       "source": "OpenDART",
       "sourceUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000296",
       "receiptNo": "20261216000296"
+    },
+    {
+      "id": "dart-20261221000270",
+      "name": "바이다",
+      "date": "2027-02-02",
+      "endDate": "2027-02-03",
+      "broker": "NH투자증권",
+      "price": null,
+      "priceBand": "7,000원 (공시 표시값)",
+      "listing": null,
+      "industry": null,
+      "description": "OpenDART 증권신고서에서 확인된 신규상장 일정",
+      "source": "OpenDART",
+      "sourceUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000270",
+      "receiptNo": "20261221000270"
     }
   ]
 }
