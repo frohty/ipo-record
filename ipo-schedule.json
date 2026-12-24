@@ -1,24 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T11:24:31+09:00",
+  "generatedAt": "2026-12-24T11:42:26+09:00",
   "source": "OpenDART + KIND",
   "notice": "청약정보는 OpenDART, 상장예정일은 한국거래소 KIND에서 종목명과 청약기간이 일치할 때만 반영합니다. 미확인 종목은 상장대기로 유지됩니다.",
   "items": [
-    {
-      "id": "dart-20261207000029",
-      "name": "마더스제약",
-      "date": "2026-12-08",
-      "endDate": "2026-12-09",
-      "broker": "KB증권, NH투자증권",
-      "price": null,
-      "priceBand": "11,000원 (공시 표시값)",
-      "listing": null,
-      "industry": null,
-      "description": "OpenDART 증권신고서에서 확인된 신규상장 일정",
-      "source": "OpenDART",
-      "sourceUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000029",
-      "receiptNo": "20261207000029"
-    },
     {
       "id": "dart-20261210000199",
       "name": "KTE",
@@ -35,24 +20,7 @@
       "receiptNo": "20261210000199"
     },
     {
-      "id": "dart-20261217000319",
-      "name": "제논",
-      "date": "2026-12-14",
-      "endDate": "2026-12-15",
-      "broker": "삼성증권",
-      "price": null,
-      "priceBand": "9,700원 (공시 표시값)",
-      "listing": "2026-12-24",
-      "industry": null,
-      "description": "OpenDART 증권신고서에서 확인된 신규상장 일정",
-      "source": "OpenDART",
-      "sourceUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000319",
-      "receiptNo": "20261217000319",
-      "listingSource": "KIND",
-      "kindUrl": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain"
-    },
-    {
-      "id": "dart-20261202000422",
+      "id": "dart-20261224000063",
       "name": "비엔케이제4호기업인수목적",
       "date": "2027-01-11",
       "endDate": "2027-01-12",
@@ -63,8 +31,8 @@
       "industry": null,
       "description": "OpenDART 증권신고서에서 확인된 신규상장 일정",
       "source": "OpenDART",
-      "sourceUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000422",
-      "receiptNo": "20261202000422"
+      "sourceUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000063",
+      "receiptNo": "20261224000063"
     },
     {
       "id": "dart-20261215000498",
@@ -110,6 +78,21 @@
       "source": "OpenDART",
       "sourceUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000229",
       "receiptNo": "20261221000229"
+    },
+    {
+      "id": "dart-20261223000712",
+      "name": "비앤비코리아",
+      "date": "2027-01-21",
+      "endDate": "2027-01-22",
+      "broker": "미래에셋증권",
+      "price": null,
+      "priceBand": "60,000원 (공시 표시값)",
+      "listing": null,
+      "industry": null,
+      "description": "OpenDART 증권신고서에서 확인된 신규상장 일정",
+      "source": "OpenDART",
+      "sourceUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000712",
+      "receiptNo": "20261223000712"
     },
     {
       "id": "dart-20261221000016",
